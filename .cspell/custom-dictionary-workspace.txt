@@ -19,3 +19,4 @@ cleanbuild
 softprops
 orbitbits
 ORBITBITS
+wordmark
